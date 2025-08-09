@@ -1,0 +1,32 @@
+name: Wire-Pod (Vector)
+version: "0.1.0"
+slug: wirepod
+description: Run Wire-Pod for Anki/Digital Dream Labs Vector inside Home Assistant.
+url: https://github.com/kercre123/wire-pod
+arch:
+  - aarch64
+  - amd64
+  - armv7
+  - armhf
+  - i386
+startup: services
+init: false
+ingress: true
+ingress_port: 8080
+ingress_entry: /
+panel_icon: mdi:robot
+panel_title: Vector
+image: ghcr.io/kercre123/wire-pod:main
+host_network: true
+apparmor: false
+privileged:
+  - NET_ADMIN
+  - SYS_ADMIN
+  - SYS_RAWIO
+full_access: false
+map:
+  - share:rw
+  - config:rw
+  - media:rw
+options: {}
+schema: {}

@@ -1,0 +1,63 @@
+say_text:
+  name: Say Text
+  description: Make Vector speak via Wire-Pod
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+      example: 1234567890abcdef
+    text:
+      description: Text to say
+      example: Hello from Home Assistant
+      required: true
+
+move_wheels:
+  name: Move Wheels
+  description: Drive Vector wheels (mm/s)
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+    left:
+      description: Left wheel speed in mm/s
+      example: 100
+      required: true
+    right:
+      description: Right wheel speed in mm/s
+      example: 100
+      required: true
+
+move_head:
+  name: Move Head
+  description: Move head at speed (rad/s)
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+    speed:
+      description: Speed in rad/s (negative to move down)
+      example: 2
+      required: true
+
+move_lift:
+  name: Move Lift
+  description: Move lift at speed (rad/s)
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+    speed:
+      description: Speed in rad/s (negative to move down)
+      example: 2
+      required: true
+
+assume_control:
+  name: Assume Behavior Control
+  description: Assume behavior control with high priority
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+
+release_control:
+  name: Release Behavior Control
+  description: Release behavior control
+  fields:
+    entry_id:
+      description: Config entry id (optional if only one configured)
+

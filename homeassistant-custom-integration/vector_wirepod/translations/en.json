@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Vector (Wire-Pod)",
+        "description": "Enter the Wire-Pod base URL and Vector's serial (ESN)",
+        "data": {
+          "host": "Wire-Pod URL (e.g. http://homeassistant.local:8080)",
+          "serial": "Vector Serial (ESN)"
+        }
+      }
+    },
+    "error": {
+      "invalid_config": "Please provide a valid URL and serial"
+    }
+  }
+}

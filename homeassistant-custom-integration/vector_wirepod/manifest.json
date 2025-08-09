@@ -1,0 +1,13 @@
+{
+  "domain": "vector_wirepod",
+  "name": "Vector (Wire-Pod)",
+  "version": "0.1.0",
+  "documentation": "https://github.com/kercre123/wire-pod",
+  "issue_tracker": "https://github.com/kercre123/wire-pod/issues",
+  "requirements": [
+    "aiohttp>=3.9.5"
+  ],
+  "codeowners": ["@kercre123"],
+  "config_flow": true,
+  "iot_class": "local_polling"
+}
